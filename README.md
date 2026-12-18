@@ -31,3 +31,4 @@ PaperMCに対応しているFFAプラグイン。
 > [!IMPORTANT]
 > - ビルドをする際、フォーク版に修正する場合はJava 21以上を用意してください。
 > - 対応は現時点Minecraft Java1.21.11を用意してください。
+![NeoFFA Banner](file.png)
