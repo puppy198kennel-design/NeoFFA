@@ -2,8 +2,8 @@
 
 # NeoFFA - API, fully boosted features
 
-[![日本語](https://img.shields.io/badge/Language-Japanese-gray?style=for-the-badge)](README.md)
-[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.en.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/🇯🇵-Japanese-lightgrey?style=for-the-badge)](https://github.com/puppy198kennel-design/NeoFFA/blob/main/README.md)
+[![🇺🇸 English](https://img.shields.io/badge/🇺🇸-English-blue?style=for-the-badge)](https://github.com/puppy198kennel-design/NeoFFA/blob/main/README.en.md)
 
 ![Version](https://img.shields.io/badge/version-2.0.0-blue)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-green)
