@@ -1,14 +1,15 @@
- <div align="center">
+<div align="center">
 
 # NeoFFA - API, fully boosted features
+
+[![日本語](https://img.shields.io/badge/言語-日本語-blue?style=for-the-badge)](README.md)
+[![English](https://img.shields.io/badge/Language-English-gray?style=for-the-badge)](README.en.md)
 
 ![Version](https://img.shields.io/badge/version-2.0.0-blue)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-green)
 ![Platform](https://img.shields.io/badge/platform-Paper-orange)
 
 <img src="file.png" width="700">
-
-[日本語](README.md) | [English](README.en.md)
 
 </div>
 
